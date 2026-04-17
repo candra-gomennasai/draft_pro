@@ -1,0 +1,90 @@
+{
+  "updated_at": "2026-04-17T06:27:32.218Z",
+  "heroes": [
+    {
+      "id": 1,
+      "name": "Marcel",
+      "role": [
+        "Fighter"
+      ],
+      "specialty": [
+        "Burst",
+        "Charge"
+      ],
+      "relation": {
+        "strong": {
+          "target_hero_id": [
+            113,
+            114
+          ]
+        },
+        "weak": {
+          "target_hero_id": [
+            32,
+            45
+          ]
+        },
+        "assist": {
+          "target_hero_id": [
+            126
+          ]
+        }
+      },
+      "win_rate": "56.4%",
+      "ban_rate": "45.2%"
+    },
+    {
+      "id": 113,
+      "name": "Yin",
+      "role": [
+        "Fighter",
+        "Assassin"
+      ],
+      "relation": {
+        "strong": {
+          "target_hero_id": [
+            100,
+            101
+          ]
+        },
+        "weak": {
+          "target_hero_id": [
+            1
+          ]
+        },
+        "assist": {
+          "target_hero_id": [
+            126
+          ]
+        }
+      },
+      "win_rate": "51.2%",
+      "ban_rate": "10.5%"
+    },
+    {
+      "id": 126,
+      "name": "Angela",
+      "role": [
+        "Support"
+      ],
+      "relation": {
+        "strong": {
+          "target_hero_id": []
+        },
+        "weak": {
+          "target_hero_id": [
+            23
+          ]
+        },
+        "assist": {
+          "target_hero_id": [
+            1,
+            113
+          ]
+        }
+      },
+      "win_rate": "50.8%",
+      "ban_rate": "5.1%"
+    }
+  ]
+}
